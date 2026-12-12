@@ -53,16 +53,6 @@
   "defaultTheme": "wal",
   "defaultThemeSetAt": "2026-11-05T22:06:42.311Z",
   "addProjectBaseDirectory": "~/repositories/",
-  "textGenerationModelSelection": {
-    "instanceId": "claudeAgent",
-    "model": "claude-sonnet-5-5",
-    "options": [
-      {
-        "id": "effort",
-        "value": "medium"
-      }
-    ]
-  },
   "providerInstances": {
     "codex": {
       "driver": "codex",
@@ -85,6 +75,10 @@
           "synthetic/hf:moonshotai/Kimi-K3.1-Pro"
         ]
       }
+    },
+    "claudeAgent": {
+      "driver": "claudeAgent",
+      "enabled": false
     }
   }
 }
