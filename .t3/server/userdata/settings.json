@@ -1,4 +1,14 @@
 {
+  "favorites": [
+    {
+      "provider": "codex",
+      "model": "gpt-6.1-sol"
+    },
+    {
+      "provider": "pi",
+      "model": "synthetic/hf:moonshotai/Kimi-K3.1-Pro"
+    }
+  ],
   "providerModelPreferences": {
     "claudeAgent": {
       "hiddenModels": [
@@ -10,6 +20,20 @@
         "claude-opus-4-5",
         "claude-sonnet-5",
         "claude-sonnet-4-6"
+      ],
+      "modelOrder": []
+    },
+    "pi": {
+      "hiddenModels": [
+        "default",
+        "openai-codex/gpt-5.6-luna",
+        "openai-codex/gpt-5.6-sol",
+        "openai-codex/gpt-5.6-terra",
+        "openai-codex/gpt-6-astra",
+        "openai-codex/gpt-6-luna",
+        "openai-codex/gpt-6-sol",
+        "openai-codex/gpt-6.1-sol",
+        "openai-codex/gpt-6.1-terra"
       ],
       "modelOrder": []
     }
@@ -26,6 +50,8 @@
   },
   "projectSettingsFolded": true,
   "idleCompaction": "onReturn",
+  "defaultTheme": "wal",
+  "defaultThemeSetAt": "2026-11-05T22:06:42.311Z",
   "addProjectBaseDirectory": "~/repositories/",
   "textGenerationModelSelection": {
     "instanceId": "claudeAgent",
@@ -40,7 +66,7 @@
   "providerInstances": {
     "codex": {
       "driver": "codex",
-      "enabled": false,
+      "enabled": true,
       "config": {
         "binaryPath": "codex",
         "homePath": "",
@@ -48,8 +74,17 @@
         "launchArgs": "",
         "customModels": []
       }
+    },
+    "pi": {
+      "driver": "pi",
+      "displayName": "Pi",
+      "enabled": true,
+      "config": {
+        "binaryPath": "pi",
+        "customModels": [
+          "synthetic/hf:moonshotai/Kimi-K3.1-Pro"
+        ]
+      }
     }
-  },
-  "defaultTheme": "wal",
-  "defaultThemeSetAt": "2026-11-05T22:06:42.311Z"
+  }
 }
