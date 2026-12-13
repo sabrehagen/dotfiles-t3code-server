@@ -54,6 +54,11 @@
   "defaultThemeSetAt": "2026-11-05T22:06:42.311Z",
   "addProjectBaseDirectory": "~/repositories/",
   "providerInstances": {
+    "antigravity": {
+      "driver": "antigravity",
+      "enabled": true,
+      "usageAccess": "allowed"
+    },
     "codex": {
       "driver": "codex",
       "enabled": true,
