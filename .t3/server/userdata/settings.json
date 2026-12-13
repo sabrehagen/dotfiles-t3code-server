@@ -25,15 +25,7 @@
     },
     "pi": {
       "hiddenModels": [
-        "default",
-        "openai-codex/gpt-5.6-luna",
-        "openai-codex/gpt-5.6-sol",
-        "openai-codex/gpt-5.6-terra",
-        "openai-codex/gpt-6-astra",
-        "openai-codex/gpt-6-luna",
-        "openai-codex/gpt-6-sol",
-        "openai-codex/gpt-6.1-sol",
-        "openai-codex/gpt-6.1-terra"
+        "default"
       ],
       "modelOrder": []
     }
@@ -76,9 +68,7 @@
       "enabled": true,
       "config": {
         "binaryPath": "pi",
-        "customModels": [
-          "synthetic/hf:moonshotai/Kimi-K3.1-Pro"
-        ]
+        "customModels": []
       }
     },
     "claudeAgent": {
