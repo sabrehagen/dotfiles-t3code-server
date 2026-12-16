@@ -72,7 +72,7 @@
     },
     "claudeAgent": {
       "driver": "claudeAgent",
-      "enabled": false
+      "enabled": true
     }
   },
   "mcpServers": {
