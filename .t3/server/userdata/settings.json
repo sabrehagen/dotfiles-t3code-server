@@ -31,19 +31,16 @@
     }
   },
   "defaultModelSelection": {
-    "instanceId": "claudeAgent",
-    "model": "claude-opus-5-5",
-    "options": [
-      {
-        "id": "effort",
-        "value": "high"
-      }
-    ]
+    "instanceId": "antigravity",
+    "model": "gemini-4-neon"
   },
   "projectSettingsFolded": true,
+  "providerDisplayNamesMigrated": true,
+  "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
   "defaultTheme": "wal",
   "defaultThemeSetAt": "2026-11-05T22:06:42.311Z",
+  "environmentIcon": "mac-mini",
   "addProjectBaseDirectory": "~/repositories/",
   "providerInstances": {
     "antigravity": {
@@ -54,6 +51,7 @@
     "codex": {
       "driver": "codex",
       "enabled": true,
+      "usageAccess": "allowed",
       "config": {
         "binaryPath": "codex",
         "homePath": "",
@@ -66,6 +64,7 @@
       "driver": "pi",
       "displayName": "Pi",
       "enabled": true,
+      "usageAccess": "allowed",
       "config": {
         "binaryPath": "pi",
         "customModels": []
