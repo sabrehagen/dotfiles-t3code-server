@@ -44,6 +44,16 @@
     "when": "!terminalFocus && (!editableFocus || composerFocus) && (isMac || !composerFocus || composerEmpty)"
   },
   {
+    "key": "mod+alt+3",
+    "command": "usage.period.month",
+    "when": "usagePageOpen && isMac"
+  },
+  {
+    "key": "mod+alt+4",
+    "command": "usage.period.quarter",
+    "when": "usagePageOpen && isMac"
+  },
+  {
     "key": "mod+shift+d",
     "command": "composer.dictation",
     "when": "!terminalFocus"
@@ -458,11 +468,11 @@
   {
     "key": "mod+shift+3",
     "command": "usage.period.month",
-    "when": "usagePageOpen"
+    "when": "usagePageOpen && !isMac"
   },
   {
     "key": "mod+shift+4",
     "command": "usage.period.quarter",
-    "when": "usagePageOpen"
+    "when": "usagePageOpen && !isMac"
   }
 ]
