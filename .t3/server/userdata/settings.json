@@ -74,5 +74,21 @@
       "driver": "claudeAgent",
       "enabled": false
     }
+  },
+  "mcpServers": {
+    "vikunja": {
+      "enabled": true,
+      "transport": {
+        "type": "http",
+        "url": "http://127.0.0.1:3456/api/v2/mcp",
+        "headers": [
+          {
+            "name": "Authorization",
+            "value": "Bearer ${VIKUNJA_MCP_TOKEN}",
+            "sensitive": false
+          }
+        ]
+      }
+    }
   }
 }
