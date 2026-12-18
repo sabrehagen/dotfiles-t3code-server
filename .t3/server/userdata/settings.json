@@ -89,6 +89,25 @@
           }
         ]
       }
+    },
+    "onepassword": {
+      "enabled": true,
+      "transport": {
+        "type": "stdio",
+        "command": "npx",
+        "args": [
+          "-y",
+          "@takescake/1password-mcp"
+        ],
+        "env": [
+          {
+            "name": "OP_SERVICE_ACCOUNT_TOKEN",
+            "value": "",
+            "sensitive": true,
+            "valueRedacted": true
+          }
+        ]
+      }
     }
   }
 }
