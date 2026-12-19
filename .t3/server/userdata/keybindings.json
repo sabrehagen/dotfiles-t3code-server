@@ -1,5 +1,25 @@
 [
   {
+    "key": "ctrl+shift+,",
+    "command": "composer.decreaseEffort",
+    "when": "!terminalFocus && !previewFocus && (!editableFocus || composerFocus)"
+  },
+  {
+    "key": "ctrl+shift+.",
+    "command": "composer.increaseEffort",
+    "when": "!terminalFocus && !previewFocus && (!editableFocus || composerFocus)"
+  },
+  {
+    "key": "ctrl+tab",
+    "command": "thread.recent.next",
+    "when": "isDesktop"
+  },
+  {
+    "key": "ctrl+shift+tab",
+    "command": "thread.recent.previous",
+    "when": "isDesktop"
+  },
+  {
     "key": "mod+alt+e",
     "command": "rightPanel.toggleMaximized"
   },

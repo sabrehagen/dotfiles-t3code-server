@@ -103,8 +103,7 @@
           {
             "name": "OP_SERVICE_ACCOUNT_TOKEN",
             "value": "",
-            "sensitive": true,
-            "valueRedacted": true
+            "sensitive": true
           }
         ]
       }
