@@ -296,6 +296,11 @@
   {
     "key": "mod+shift+h",
     "command": "composer.host",
+    "when": "false"
+  },
+  {
+    "key": "mod+shift+h",
+    "command": "composer.cycleHost",
     "when": "!terminalFocus"
   },
   {
