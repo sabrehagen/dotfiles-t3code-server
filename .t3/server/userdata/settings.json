@@ -7,6 +7,14 @@
     {
       "provider": "pi",
       "model": "synthetic/hf:moonshotai/Kimi-K3.1-Pro"
+    },
+    {
+      "provider": "pi",
+      "model": "enigma-labs/flux2-klein-9b-uncensored"
+    },
+    {
+      "provider": "pi",
+      "model": "enigma-labs/huihui-qwen4-35b-a3b-256k"
     }
   ],
   "providerModelPreferences": {
@@ -38,6 +46,10 @@
   "providerDisplayNamesMigrated": true,
   "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
+  "promptSuggestionsEnabled": false,
+  "disabledAgentMcpServers": [
+    "plugin:vercel:vercel"
+  ],
   "defaultTheme": "wal",
   "defaultThemeSetAt": "2026-11-05T22:06:42.311Z",
   "environmentIcon": "mac-mini",
@@ -109,6 +121,5 @@
         ]
       }
     }
-  },
-  "promptSuggestionsEnabled": false
+  }
 }
