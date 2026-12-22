@@ -513,7 +513,7 @@
     "command": "sidebar.search"
   },
   {
-    "key": "ctrl+alt+e",
+    "key": "ctrl+alt+t",
     "command": "sidebar.clearSearch"
   }
 ]
