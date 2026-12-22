@@ -499,5 +499,13 @@
     "key": "mod+shift+4",
     "command": "usage.period.quarter",
     "when": "usagePageOpen && !isMac"
+  },
+  {
+    "key": "mod+arrowdown",
+    "command": "thread.nextTurn"
+  },
+  {
+    "key": "mod+arrowup",
+    "command": "thread.previousTurn"
   }
 ]
