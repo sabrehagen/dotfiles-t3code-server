@@ -507,5 +507,13 @@
   {
     "key": "mod+arrowup",
     "command": "thread.previousTurn"
+  },
+  {
+    "key": "ctrl+alt+f",
+    "command": "sidebar.search"
+  },
+  {
+    "key": "ctrl+alt+e",
+    "command": "sidebar.clearSearch"
   }
 ]
