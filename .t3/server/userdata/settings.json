@@ -52,6 +52,7 @@
   "providerDisplayNamesMigrated": true,
   "githubStarPromptDismissed": true,
   "idleCompaction": "onReturn",
+  "threadGroupsEnabled": true,
   "promptSuggestionsEnabled": false,
   "disabledAgentMcpServers": [
     "plugin:vercel:vercel"
