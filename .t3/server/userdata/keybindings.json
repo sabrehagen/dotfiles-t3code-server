@@ -515,5 +515,17 @@
   {
     "key": "ctrl+alt+t",
     "command": "sidebar.clearSearch"
+  },
+  {
+    "key": "alt+-",
+    "command": "thread.recent.previous"
+  },
+  {
+    "key": "alt+shift+-",
+    "command": "thread.recent.next"
+  },
+  {
+    "key": "alt+t",
+    "command": "thread.regenerateTitle"
   }
 ]
